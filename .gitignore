@@ -1,0 +1,28 @@
+# ===== Datasets =====
+*seed*
+*SEED*
+SEED-VIG/
+SEED-VIG.zip
+IMDB Dataset.csv
+
+# ===== Notebooks to exclude =====
+ex.ipynb
+
+# ===== Model weights =====
+*.pth
+*.pt
+*.ckpt
+
+# ===== CUDA / CuPy =====
+.cupy/
+
+# ===== IDE / Remote tooling =====
+.vscode-server/
+.cursor-server/
+.windsurf-server/
+.idea/
+.lightning_studio/
+
+# ===== Data archives =====
+*.zip
+*.csv
